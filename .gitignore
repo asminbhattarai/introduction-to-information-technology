@@ -1,0 +1,19 @@
+# Temporary files
+~$*.doc*
+~$*.dot*
+~$*.ppt*
+~$*.xls*
+*.asd
+*.log
+*.tmp
+*.temp
+*.xlk
+Backup of *.doc*
+
+# IDE files
+.vscode/
+.idea/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
